@@ -1,0 +1,53 @@
+{
+  "settings": {
+    "calibration": {
+      "scene": "facade",
+      "size": 64
+    },
+    "validation": {
+      "scene": "fruit",
+      "size": 96
+    },
+    "symmetric_radius": 9,
+    "relative_amplitudes": [
+      1e-10,
+      1e-08,
+      1e-06
+    ],
+    "lambda_grid": [
+      1e-10,
+      1e-09,
+      1e-08,
+      1e-07,
+      1e-06,
+      1e-05,
+      0.0001
+    ],
+    "random_seed": 20261205,
+    "display_amplitude": 1e-08
+  },
+  "selected_lambda": 1e-05,
+  "spectra": {
+    "symmetric": {
+      "left_sigma_min": 0.00021164485422435212,
+      "right_sigma_min": 0.00021164485422435212,
+      "operator_condition_2": 21967778.14684538,
+      "maximum_absolute_gain": 22324645.55302854,
+      "gain_prediction_relative_disagreement": 1.8631762799259377e-12
+    },
+    "motion": {
+      "left_sigma_min": 0.20029973374770227,
+      "right_sigma_min": 0.14313426670843837,
+      "operator_condition_2": 34.82082412350366,
+      "maximum_absolute_gain": 34.879962599816274,
+      "gain_prediction_relative_disagreement": 5.155875726359227e-13
+    }
+  },
+  "environment": {
+    "python": "3.14.3",
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.8",
+    "system": "Windows"
+  }
+}

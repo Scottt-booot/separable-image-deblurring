@@ -1,0 +1,9 @@
+{
+  "calibration": {"scene": "facade", "size": 64},
+  "validation": {"scene": "fruit", "size": 96},
+  "symmetric_radius": 9,
+  "relative_amplitudes": [1e-10, 1e-08, 1e-06],
+  "lambda_grid": [1e-10, 1e-09, 1e-08, 1e-07, 1e-06, 1e-05, 1e-04],
+  "random_seed": 20261205,
+  "display_amplitude": 1e-08
+}
